@@ -1,0 +1,26 @@
+# Notre histoire — Bonne année 2027
+
+## Ajouter vos photos
+1. Ouvrez le dossier `photos`.
+2. Remplacez les fichiers indiqués dans `index.html` par vos photos.
+3. Gardez les noms `photo1.jpg`, `photo2.jpg`, `photo3.jpg`, `photo4.jpg`, ou modifiez les chemins dans `index.html`.
+4. Vous pouvez ajouter d'autres blocs `<figure>` dans la section `#photos` pour afficher davantage de photos.
+
+Formats conseillés : JPG, PNG ou WebP. Pour un chargement rapide sur téléphone, redimensionnez les grandes photos (environ 1600 px de large maximum).
+
+## Ajouter vos vidéos
+1. Ouvrez le dossier `videos`.
+2. Placez vos vidéos MP4 nommées `video1.mp4` et `video2.mp4`, ou modifiez les chemins dans `index.html`.
+3. Pour ajouter une troisième vidéo, copiez un bloc `<div class="video-card">...</div>` dans la section `#videos`.
+
+## Personnaliser le texte
+Ouvrez `index.html` avec VS Code ou un éditeur de texte. Vous pouvez modifier les prénoms, la lettre, les légendes et les titres.
+
+## Tester le site
+Double-cliquez sur `index.html` pour l'ouvrir dans votre navigateur. Pour le partager avec votre femme, mettez en ligne tout le dossier du site (index.html, style.css, photos et vidéos) sur un hébergeur web statique. Les médias doivent être téléversés avec le site : ils ne seront pas visibles si vous gardez les fichiers uniquement sur votre ordinateur.
+
+Conseil : compressez les vidéos avant publication afin que le site se charge plus facilement sur mobile. Ne publiez pas de photos ou vidéos intimes ou que l'autre personne ne souhaite pas partager.
+
+
+## Feux d’artifice à l’ouverture
+Le fichier fireworks.js lance automatiquement une animation lorsque la page s’ouvre. Gardez-le avec index.html et style.css lors de la mise en ligne.
